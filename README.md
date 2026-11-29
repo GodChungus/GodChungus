@@ -17,7 +17,7 @@
 
 </div>
 
-<h2 align="center">🔨 Things I Use 🔨</h2>
+<h2 align="center">🔨 Software I'm Familiar With 🔨</h2>
 
 <div align="center">
   <a href="https://skillicons.dev">
