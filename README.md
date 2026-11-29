@@ -34,10 +34,10 @@
 
 <p align="center">
   <a href="https://github.com/GodChungus">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=GodChungus&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GodChungus&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
   </a>
   <a href="https://github.com/GodChungus">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GodChungus&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GodChungus&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   </a>
   <br>
   <a href="https://git.io/streak-stats">
