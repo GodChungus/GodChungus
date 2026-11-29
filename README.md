@@ -39,6 +39,10 @@
   <a href="https://github.com/GodChungus">
     <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GodChungus&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   </a>
+  <br>
+  <a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com/?user=GodChungus&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
 </p>
 
 
