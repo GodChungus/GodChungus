@@ -47,7 +47,7 @@
 
 
 
-<h2 align="center">💻 Repositories 💻</h2>
+<h2 align="center">💻 Some of my Repositories 💻</h2>
 
 <p align="center">
   <a href="https://github.com/GodChungus/Face-Recognition-in-Arduino">
