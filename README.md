@@ -49,15 +49,15 @@
 
 <p align="center">
   <a href="https://github.com/GodChungus/Face-Recognition-in-Arduino">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=GodChungus&repo=Face-Recognition-in-Arduino&theme=tokyonight&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=GodChungus&repo=Face-Recognition-in-Arduino&theme=tokyonight&hide_border=true" />
   </a>
 
   <a href="https://github.com/GodChungus/9618-Past-Papers-4">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=GodChungus&repo=9618-Past-Papers-4&theme=tokyonight&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=GodChungus&repo=9618-Past-Papers-4&theme=tokyonight&hide_border=true" />
   </a>
 
   <a href="https://github.com/GodChungus/OTIS-Excerpts-Solutions">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=GodChungus&repo=OTIS-Excerpts-Solutions&theme=tokyonight&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=GodChungus&repo=OTIS-Excerpts-Solutions&theme=tokyonight&hide_border=true" />
   </a>
 </p>
 
